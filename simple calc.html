@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Simple Calculator</title>
+
+    <style>
+        .container {
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body bgcolor="lightyellow">
+
+    <div class="container">
+
+        <h2>CALCULATOR</h2>
+
+        First number:
+        <input type="number" id="n1"><br><br>
+
+        Second number:
+        <input type="number" id="n2"><br><br>
+
+        <button onclick="add()">+</button>
+        <button onclick="subtract()">-</button>
+        <button onclick="multiply()">*</button>
+        <button onclick="division()">/</button>
+
+        <h3>Result: <span id="result"></span></h3>
+
+    </div>
+
+    <script>
+        function add() {
+            let a = Number(document.getElementById("n1").value);
+            let b = Number(document.getElementById("n2").value);
+
+            document.getElementById("result").innerHTML = a + b;
+        }
+
+        function subtract() {
+            let a = Number(document.getElementById("n1").value);
+            let b = Number(document.getElementById("n2").value);
+
+            document.getElementById("result").innerHTML = a - b;
+        }
+
+        function multiply() {
+            let a = Number(document.getElementById("n1").value);
+            let b = Number(document.getElementById("n2").value);
+
+            document.getElementById("result").innerHTML = a * b;
+        }
+
+        function division() {
+            let a = Number(document.getElementById("n1").value);
+            let b = Number(document.getElementById("n2").value);
+
+            document.getElementById("result").innerHTML = a / b;
+        }
+    </script>
+
+</body>
+</html>
